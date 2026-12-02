@@ -141,7 +141,7 @@ if __name__=="__main__":
         v1 = (x + 1)>>2
         v2 = (x - 1)>>1
         print(f"MIKE change of theta coordinates with x= {x}")
-        print(f"(x+1)/4 = {v1 % 4} mod 4 and (x-1)/2 = {v2 % 4}")
+        print(f"(x+1)/4 = {v1 % 4} mod 4 and (x-1)/2 = {v2 % 4} mod 4")
         A=matrix(Integers(4),[[0,0,0,0],[0,0,0,0],
         [2,0,-1,0],[0,2,0,-1]]).transpose()
         B=matrix(Integers(4),[[1,0,2,0],[0,1,0,2],
