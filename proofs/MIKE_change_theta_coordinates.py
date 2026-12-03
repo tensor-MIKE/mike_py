@@ -163,6 +163,30 @@ if __name__=="__main__":
         print(N)
         
     print("Computed all possible change of theta coordinates for lemma F.14")
+    print("Script for Corollary G.15\n")
+    A=matrix(Integers(4),[[1,0,0,0],[0,1,0,0],
+    [0,0,1,0],[0,0,0,1]]).transpose()
+    B=matrix(Integers(4),[[0,0,1,0],[0,0,0,1],
+        [1,0,0,0],[0,1,0,0]]).transpose()
+    C=matrix(Integers(4),[[0,0,2,0],[0,0,0,2],
+        [2,0,0,0],[0,2,0,0]]).transpose()
+    D=matrix(Integers(4),[[-1,0,0,0],[0,-1,0,0],
+        [0,0,-1,0],[0,0,0,-1]]).transpose()
+    
+    
+        
+    M=block_matrix([[A,C],[B,D]])
+    if not is_symplectic_matrix_dim4(M):
+        print("Error")
+
+    print("Symplectic change of basis is : ")
+    print(M)
+    
+    N = base_change_theta_dim4(M,I)
+    print("change of theta coordinates is : ")
+    print(N)
+    
+    print("Computed all possible change of theta coordinates for Corollary G.15")
     print("==" * 40)
 
     print("Script for Corollary G.17\n")
@@ -188,3 +212,4 @@ if __name__=="__main__":
     
     print("Computed all possible change of theta coordinates for Corollary G.17")
     print("==" * 40)
+
