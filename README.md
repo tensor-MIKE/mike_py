@@ -1,10 +1,10 @@
 # MIKE: Module Isogeny Key Exchange
 
-A SageMath implementation of the isogeny based NIKE: MIKE
+A SageMath implementation of the isogeny-based NIKE: MIKE
 
 ## Parameter sets
 
-This implementation currently has the three parameter sets targetting NIST levels I, III, V for both the "FastMIKE" and "ConservativeMIKE" families. Including your own parameter set is as easy as picking 
+This implementation currently has the three parameter sets targeting NIST levels I, III, V for both the "FastMIKE" and "ConservativeMIKE" families. Including your own parameter set is as easy as picking 
 
 ```py
 from mike.mike import Mike
