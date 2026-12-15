@@ -1,6 +1,7 @@
 # MIKE: Module Isogeny Key Exchange
 
-A SageMath implementation of the isogeny-based NIKE: MIKE
+A SageMath implementation of the isogeny-based NIKE: MIKE ([ePrint](https://ia.cr/2026/2377)), 
+containing also the examples from the MIKE for Beginners paper ([ePrint](https://ia.cr/2026/2967)).
 
 ## Parameter sets
 
@@ -36,6 +37,11 @@ you should be able to run the tests directly within python:
 python -m pip install -r requirements.txt
 python -m pytest
 ```
+
+## Examples
+The folder `examples` contains the examples from the MIKE for Beginners paper. This includes a small toy example
+of a MIKE key exchange over the finite field with 127 elements.
+
 
 ## Implementation Notes
 
